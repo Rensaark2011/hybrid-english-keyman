@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>17.0.0.0</KeymanDeveloperVersion>
+    <FileVersion>12.0</FileVersion>
+  </System>
+  <Options>
+    <FollowKeyboardVersion/>
+  </Options>
+  <Info>
+    <Name URL="">Custom Hybrid English</Name>
+    <Version URL="">1.0</Version>
+  </Info>
+  <Files>
+    <File>
+      <Name>..\build\custom.en-us.model.js</Name>
+      <Description>Lexical model</Description>
+      <FileType>.js</FileType>
+    </File>
+  </Files>
+  <LexicalModels>
+    <LexicalModel>
+      <Name>Custom Hybrid English</Name>
+      <ID>custom.en-us</ID>
+      <Languages>
+        <Language ID="en-US">English (US)</Language>
+      </Languages>
+    </LexicalModel>
+  </LexicalModels>
+</Package>
